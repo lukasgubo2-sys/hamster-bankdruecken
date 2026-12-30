@@ -1,0 +1,6 @@
+cad/stl/
+__pycache__/
+*.bak
+# own shopping list, the public list is in the README
+teile.csv
+IDEE.md

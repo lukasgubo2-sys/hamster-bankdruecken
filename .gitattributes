@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.step -text
+*.sc binary
+*.3mf binary
+*.png binary
